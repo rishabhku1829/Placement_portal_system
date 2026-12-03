@@ -1,11 +1,5 @@
 # Placement-Portal-App-Development
-
-1. Student Details   
-Name: Rishabh Kumar   
-Roll Number: 24f2008155   
-Email: 24f2008155@ds.study.iitm.ac.in  
-
-
+ 
 2. Project Details   
 Project Title: Placement System   
 Problem Statement:   
@@ -67,9 +61,3 @@ Doctor only able to login if admin approved its profile
 Applications cab be booked by students  
 Doctor can also make their own drives for students     
 Responsive UI built with manual css   
-
-
-8. Video Presentation   
-Drive Link:   
-https://drive.google.com/file/d/1618PVV_lcur3DUh8_y7IPZsBXsoU68LZ/view?usp=sharing 
-(Accessible to all with “View” permission.) 
